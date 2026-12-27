@@ -1,15 +1,11 @@
 import 'package:chewie/chewie.dart';
 import 'package:chewie/src/center_play_button.dart';
-import 'package:chewie/src/cupertino/cupertino_controls.dart';
-import 'package:chewie/src/material/material_controls.dart';
-import 'package:chewie/src/material/material_desktop_controls.dart';
 import 'package:chewie/src/notifiers/index.dart';
 import 'package:chewie/src/player_with_controls.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:video_player/video_player.dart';
-import 'package:video_player_platform_interface/video_player_platform_interface.dart';
 
 import 'fake_video_player_platform.dart';
 
